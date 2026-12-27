@@ -9,7 +9,7 @@ Minimal, local-first personal studio hub by Joshua Olatunji (`@OkayJoshDev`), mo
 - `now.html` — Active focus, newest release card, and recent releases log
 - `about.html` — Solo founder story, beliefs, and 7-Day Sentinel Pilot inquiry
 - `llms.txt` — Machine-readable index for ChatGPT, Claude, and coding agents
-- `assets/` — Portrait (`avatar.jpg`) and real desktop app icons (`icon-voice.png`, `icon-sprout.png`)
+- `assets/` — Portrait (`avatar.jpg`) and official app & project icons (`icon-gravpulse.png`, `icon-sentinel.png`, `icon-voice.png`, `icon-sprout.png`, `icon-yieldstack.png`, `icon-okayjosh.png`)
 - `previews/` — 2× retina `.jpg` renders of all 6 views (excluded from edge deploys via `.assetsignore`)
 
 ## Local Preview
