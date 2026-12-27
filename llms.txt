@@ -1,6 +1,6 @@
 # EtentLabs
 
-> Local-first developer, voice, and learning software built by Joshua Olatunji (@OkayJoshDev). No cloud lock-in, no ads, no tracking.
+> Local-first developer, voice, and learning software — plus macro-fintech research and distributed systems playbooks — built by Joshua Olatunji (@OkayJoshDev). No cloud lock-in, no ads, no tracking.
 
 ## Products
 - [GravPulse](https://gravpulse.etentlabs.com/): Free MIT-licensed 4.5 MB Rust/Tauri desktop app that reads local Antigravity, Claude Code, Codex CLI, and Grok Build logs read-only to track token spend and prompt cache hit rates per repository.
@@ -13,11 +13,15 @@
 - [Joshua Olatunji (@okayjosh)](https://okayjosh.github.io/): Distributed systems, fintech rails, and ML alignment portfolio featuring engineering playbooks, architecture templates, changelogs, and scripts.
 
 ## Pages
-- [Home & Catalog](https://etentlabs.com/)
+- [Home](https://etentlabs.com/)
+- [Apps & Projects Catalog](https://etentlabs.com/apps)
 - [Guides](https://etentlabs.com/guides)
 - [Now & Changelog](https://etentlabs.com/now)
 - [About & 7-Day Sentinel Pilot](https://etentlabs.com/about)
+- [Full LLM Corpus](https://etentlabs.com/llms-full.txt)
 
 ## Links
 - GitHub: https://github.com/OkayJosh
 - X: https://x.com/OkayJoshDev
+- Portfolio: https://okayjosh.github.io/
+- Sitemap: https://etentlabs.com/sitemap.xml

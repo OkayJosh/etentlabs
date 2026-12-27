@@ -7,6 +7,7 @@
   <meta name="description" content="Local-first desktop apps, macro-fintech research, and systems playbooks by Joshua Olatunji — GravPulse, Sentinel, Voice Paraphraser, Sprout Studio, The Yield Stack, and @okayjosh." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="EtentLabs" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://etentlabs.com/apps" />
   <meta property="og:title" content="Apps &amp; Projects — EtentLabs" />
   <meta property="og:description" content="Local-first desktop apps, macro-fintech research, and systems playbooks by Joshua Olatunji — GravPulse, Sentinel, Voice Paraphraser, Sprout Studio, The Yield Stack, and @okayjosh." />
@@ -26,10 +27,109 @@
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#ffffff" />
   <link rel="canonical" href="https://etentlabs.com/apps" />
+  <link rel="alternate" type="text/plain" title="EtentLabs LLMs Index" href="/llms.txt" />
+  <link rel="alternate" type="text/plain" title="EtentLabs Full LLM Corpus" href="/llms-full.txt" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://etentlabs.com/apps#webpage",
+        "url": "https://etentlabs.com/apps",
+        "name": "Apps & Projects — EtentLabs",
+        "description": "Local-first desktop apps, macro-fintech research, and systems playbooks by Joshua Olatunji.",
+        "isPartOf": { "@id": "https://etentlabs.com/#website" },
+        "mainEntity": { "@id": "https://etentlabs.com/apps#list" }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://etentlabs.com/apps#list",
+        "name": "EtentLabs Apps, Research & Portfolio",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "GravPulse",
+              "url": "https://gravpulse.etentlabs.com/",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "macOS, Linux, Windows",
+              "description": "Free MIT-licensed desktop app that reads local Antigravity, Claude Code, Codex CLI, and Grok Build logs read-only to track token spend and prompt cache hit rates per repo.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Sentinel",
+              "url": "https://sentinel.etentlabs.com/",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "macOS, Linux, Windows",
+              "description": "Deterministic PR review gate and MCP guardrails for coding agents."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Voice Paraphraser Studio",
+              "url": "https://voice.etentlabs.com/",
+              "applicationCategory": "ProductivityApplication",
+              "operatingSystem": "macOS, Linux, Windows",
+              "description": "Offline desktop app with Cloze Recall fade-out, local Whisper transcription, Q&A defense mode, and clean .docx export.",
+              "offers": [
+                { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
+                { "@type": "Offer", "name": "Founding Lifetime", "price": "29", "priceCurrency": "USD" }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Sprout Studio",
+              "url": "https://sprout.etentlabs.com/",
+              "applicationCategory": "EducationalApplication",
+              "operatingSystem": "macOS, Linux, Windows",
+              "description": "Free, 100% offline Montessori-inspired reading, Singapore Math, handwriting, and Olympiad reasoning desktop studio for ages 4-10.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "Periodical",
+              "name": "The Yield Stack",
+              "url": "https://yieldstack.etentlabs.com/",
+              "description": "Institutional-grade macro-fintech research monographs on capital plumbing, sovereign settlement rails, and programmable treasury infrastructure."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "WebSite",
+              "name": "Joshua Olatunji (@okayjosh)",
+              "url": "https://okayjosh.github.io/",
+              "description": "Distributed systems, fintech rails, and ML alignment portfolio with engineering playbooks, ADR templates, changelogs, and scripts."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>

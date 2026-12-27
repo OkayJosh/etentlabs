@@ -7,6 +7,7 @@
   <meta name="description" content="About Joshua Olatunji — systems engineer, AI researcher, and indie maker of EtentLabs." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="EtentLabs" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://etentlabs.com/about" />
   <meta property="og:title" content="About Joshua Olatunji — EtentLabs" />
   <meta property="og:description" content="Systems engineer, AI researcher, and indie maker of EtentLabs. Local-first tools and 7-day Sentinel pilots." />
@@ -26,10 +27,50 @@
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#ffffff" />
   <link rel="canonical" href="https://etentlabs.com/about" />
+  <link rel="alternate" type="text/plain" title="EtentLabs LLMs Index" href="/llms.txt" />
+  <link rel="alternate" type="text/plain" title="EtentLabs Full LLM Corpus" href="/llms-full.txt" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://etentlabs.com/about#webpage",
+        "url": "https://etentlabs.com/about",
+        "name": "About Joshua Olatunji — EtentLabs",
+        "isPartOf": { "@id": "https://etentlabs.com/#website" },
+        "mainEntity": { "@id": "https://etentlabs.com/#author" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://etentlabs.com/#author",
+        "name": "Joshua Olatunji",
+        "alternateName": ["OkayJosh", "OkayJoshDev"],
+        "jobTitle": "Lead Distributed Systems Engineer & Indie App Maker",
+        "url": "https://etentlabs.com/about",
+        "image": "https://etentlabs.com/assets/avatar.jpg",
+        "knowsAbout": [
+          "Distributed Systems",
+          "Fintech Payment Infrastructure",
+          "Deterministic PR Governance",
+          "LLM Alignment",
+          "Local-First Software",
+          "Macro-Fintech Research"
+        ],
+        "sameAs": [
+          "https://x.com/OkayJoshDev",
+          "https://github.com/OkayJosh",
+          "https://okayjosh.github.io/",
+          "https://yieldstack.etentlabs.com/"
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>

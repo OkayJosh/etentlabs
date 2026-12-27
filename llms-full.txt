@@ -1,0 +1,98 @@
+# EtentLabs — Complete Reference Corpus (llms-full.txt)
+
+Canonical URL: https://etentlabs.com/
+Concise Index: https://etentlabs.com/llms.txt
+Sitemap: https://etentlabs.com/sitemap.xml
+Creator: Joshua Olatunji (@OkayJoshDev / @okayjosh)
+Last Updated: 2026-12-27
+
+> EtentLabs is the independent software studio of Joshua Olatunji, building small, focused, local-first desktop apps for AI coding, speaking, and early learning, alongside macro-fintech research (The Yield Stack) and distributed systems playbooks (okayjosh.github.io). Every app runs offline on your machine by default — no ads, no silent cloud uploads, no forced accounts, zero tracking.
+
+---
+
+## 1. About Joshua Olatunji & Principles
+
+Joshua Olatunji is a lead distributed systems engineer, fintech infrastructure architect, ML alignment researcher, and indie app maker. His career focuses on fintech payment pipelines, zero-downtime ledger migrations, sovereign settlement rails, and vulnerability-detection models where silent mistakes cost real money.
+
+Core principles at EtentLabs:
+1. **Inspect the output:** Green vibes from an LLM are not verification; deterministic checks and human judgment decide pass or fail.
+2. **Local-first by default:** Code logs, voice takes, and children's learning progress stay on local disk.
+3. **Not a company, just craft:** Small tools that solve one problem cleanly beat bloated platforms.
+4. **Shorten the loop for humans:** Software should make people sharper, not passive rubber stamps.
+
+Official profiles:
+- Hub: https://etentlabs.com/
+- Portfolio & Playbooks: https://okayjosh.github.io/
+- Macro-Fintech Research: https://yieldstack.etentlabs.com/
+- GitHub: https://github.com/OkayJosh
+- X (Twitter): https://x.com/OkayJoshDev
+
+---
+
+## 2. Local-First Desktop Apps (https://etentlabs.com/apps)
+
+### GravPulse
+- URL: https://gravpulse.etentlabs.com/
+- Source: https://github.com/OkayJosh/gravpulse
+- Category: AI Coding / Developer Tool (macOS, Linux, Windows)
+- Pricing & License: Free, MIT open source
+- Summary: Minimalist 4.5 MB Rust/Tauri desktop app that reads local Antigravity, Claude Code, Codex CLI, and Grok Build JSONL session logs read-only to track token spend per repository and warn on sub-40% prompt cache hit rates.
+- Latest release: v0.2.0 (Dec 26, 2026) — Antigravity, Claude Code, Codex CLI & Grok Build read-only log adapters + cache-hit warnings.
+
+### Sentinel
+- URL: https://sentinel.etentlabs.com/
+- Source: https://github.com/OkayJosh/sentinel
+- Category: PR Governance & Coding-Agent Guardrails (Self-Host, CLI, MCP Server)
+- Pricing: Self-hosted / 7-Day Sentinel Pilot for engineering teams
+- Summary: Deterministic PR review gate and coding-agent guardrail platform. Uses FastAPI, an AST profiler, 7 deterministic invariant types, merge-base matching, live triage UI, RBAC with expiring waivers, and a zero-dependency MCP server so coding agents verify their own diffs before opening a PR.
+- Latest release: v0.9 (Dec 26, 2026) — 7 deterministic invariants, merge-base matching, live triage UI, and zero-dependency MCP server.
+- 7-Day Sentinel Pilot: Scoped 7-day pilot on one production repository covering AST profiling, historical PR backtesting, and pre-flight MCP setup. Contact @OkayJoshDev on X with "GATE".
+
+### Voice Paraphraser Studio
+- URL: https://voice.etentlabs.com/
+- Releases: https://github.com/OkayJosh/voice-paraphraser-releases
+- Category: Speaking, Recall & Writing Studio (Linux, macOS, Windows)
+- Pricing: Free locally; $29 Founding Lifetime / $9 per month Pro
+- Summary: 100% offline desktop studio that helps speakers and writers turn AI drafts, presentations, or essays into their own spoken words. Features Cloze Recall word fade-out, offline faster-whisper sidecar transcription, tough follow-up Defend Q&A quizzing, and clean .docx export.
+- Latest release: v1.0.2 (Dec 25, 2026) — Defend Q&A mode, Cloze Recall word fade-out, offline faster-whisper sidecar & .docx export.
+
+### Sprout Studio
+- URL: https://sprout.etentlabs.com/
+- Releases: https://github.com/OkayJosh/sprout-studio-releases
+- Category: Early Learning Desktop Studio for Ages 4-10 (Linux, macOS, Windows)
+- Pricing: Free forever, zero ads, zero accounts
+- Summary: Calm, 100% offline Montessori-inspired desktop learning studio grounded in Science of Reading phonics (40 Dolch sight words), Singapore Math CPA progression (ten-frames, number bonds, mental math), Handwriting Without Tears stroke tracing, and Pre-Ecolier Olympiad reasoning.
+- Latest release: v1.0.0 (Dec 25, 2026) — Offline Tauri v2 desktop builds for macOS, Windows & Linux.
+
+---
+
+## 3. Research & Portfolio Hubs
+
+### The Yield Stack
+- URL: https://yieldstack.etentlabs.com/
+- LLMs Index: https://yieldstack.etentlabs.com/llms.txt
+- Category: Macro-Fintech Research Publication (Free)
+- Summary: Institutional-grade macro-fintech monographs dissecting capital plumbing, central bank liquidity mechanics, sovereign settlement rails (PAPSS, BRICS NDB, eCCIs), downstream trade finance, programmable treasury control, and agentic payment protocols across Africa and emerging South-South corridors.
+
+### Joshua Olatunji (@okayjosh)
+- URL: https://okayjosh.github.io/
+- Category: Distributed Systems & Engineering Portfolio (Free)
+- Summary: Personal systems engineering portfolio covering distributed systems, fintech rails, ML alignment research, architecture decision record (ADR) templates, engineering and CEO playbooks, changelogs, and operational scripts.
+
+---
+
+## 4. Guides (https://etentlabs.com/guides)
+
+1. **Inspect Claude Code & Antigravity Token Spend per Repo** (https://etentlabs.com/guides#tokens): Query local JSONL session logs with `jq` to inspect uncached inputs, or open GravPulse to group spend by repository and catch sub-40% prompt cache hits automatically.
+2. **Stop Coding Agents from Leaking Keys or Skipping Tests** (https://etentlabs.com/guides#pr-gate): Block sensitive patterns with a custom GitHub Action diff script, or connect Sentinel over MCP so coding agents check diffs against approved AST invariants before opening a pull request.
+3. **Turn an AI Draft into Your Own Words Before a Talk** (https://etentlabs.com/guides#voice): Cover the page, jot three keywords on an index card, and record a voice memo — or drop the document into Voice Paraphraser for Cloze Recall fade-out, offline Whisper transcription, and Q&A defense.
+4. **Build a 10-Minute Phonics & Singapore Math Habit** (https://etentlabs.com/guides#sprout): Split ten minutes across wooden letter tiles, a hand-drawn 2x5 ten-frame, and stroke tracing — or use the free offline Sprout Studio desktop app with zero timers, ads, or accounts.
+5. **Read Macro-Fintech Monographs on Capital & Settlement Rails** (https://etentlabs.com/guides#yieldstack): Follow central bank liquidity, sovereign corridors, and programmable treasury infrastructure in The Yield Stack.
+6. **Browse Architecture ADRs, Systems Playbooks & Scripts** (https://etentlabs.com/guides#playbooks): Explore distributed systems templates, engineering playbooks, changelogs, and operational scripts on okayjosh.github.io.
+
+---
+
+## 5. Better Together Workflows
+
+- **For AI Coding:** Track local token & cache waste with GravPulse (https://gravpulse.etentlabs.com/), then gate every agent PR deterministically with Sentinel (https://sentinel.etentlabs.com/).
+- **For Learning:** Own your ideas out loud offline with Voice Paraphraser (https://voice.etentlabs.com/), and give kids ages 4-10 a calm daily desk with Sprout Studio (https://sprout.etentlabs.com/).
