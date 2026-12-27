@@ -2,6 +2,7 @@
   // Filter pills on apps.html
   const pills = Array.from(document.querySelectorAll('[data-filter]'));
   const cards = Array.from(document.querySelectorAll('[data-tags]'));
+  const filterSections = Array.from(document.querySelectorAll('[data-filter-section]'));
   pills.forEach(pill => {
     pill.addEventListener('click', () => {
       const target = pill.getAttribute('data-filter');
@@ -9,6 +10,10 @@
       cards.forEach(c => {
         const tags = (c.getAttribute('data-tags') || '').split(' ');
         c.classList.toggle('hidden', target !== 'all' && !tags.includes(target));
+      });
+      filterSections.forEach(sec => {
+        const hasVisible = Array.from(sec.querySelectorAll('[data-tags]')).some(c => !c.classList.contains('hidden'));
+        sec.classList.toggle('hidden', !hasVisible);
       });
     });
   });
@@ -19,6 +24,8 @@
     { group: 'Featured Apps', title: 'Sentinel', sub: 'Deterministic PR gate & MCP guardrails', url: 'https://sentinel.etentlabs.com', tag: 'Pilot' },
     { group: 'Featured Apps', title: 'Voice Paraphraser', sub: 'Explain any draft out loud, offline', url: 'https://voice.etentlabs.com', tag: 'Free / $29' },
     { group: 'Featured Apps', title: 'Sprout Studio', sub: 'Calm reading, maths & writing for ages 4–10', url: 'https://sprout.etentlabs.com', tag: 'Free' },
+    { group: 'Research & Portfolio', title: 'The Yield Stack', sub: 'Macro-fintech monographs on capital plumbing & settlement rails', url: 'https://yieldstack.etentlabs.com/', tag: 'Research' },
+    { group: 'Research & Portfolio', title: 'Joshua Olatunji (@okayjosh)', sub: 'Distributed systems portfolio, engineering playbooks & scripts', url: 'https://okayjosh.github.io/', tag: 'Portfolio' },
     { group: 'Guides', title: 'Inspect Claude Code & Antigravity token spend', sub: 'GravPulse and local jq queries', url: 'guides.html#tokens', tag: 'Guide' },
     { group: 'Guides', title: 'Stop coding agents from leaking keys in PRs', sub: 'Sentinel and GitHub Actions', url: 'guides.html#pr-gate', tag: 'Guide' },
     { group: 'Guides', title: 'Rehearse a draft without sounding like AI prose', sub: 'Voice Paraphraser and cue cards', url: 'guides.html#voice', tag: 'Guide' },

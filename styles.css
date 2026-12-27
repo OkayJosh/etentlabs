@@ -357,7 +357,8 @@ main { flex: 1; }
   transform: translateY(-1px);
 }
 
-.sindre-app-card.hidden { display: none; }
+.sindre-app-card.hidden,
+.apps-section.hidden { display: none; }
 
 .app-squircle {
   width: 72px;

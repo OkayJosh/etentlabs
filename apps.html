@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Apps — EtentLabs</title>
-  <meta name="description" content="4 local-first desktop apps by Joshua Olatunji for macOS, Linux &amp; Windows — GravPulse, Sentinel, Voice Paraphraser, and Sprout Studio." />
+  <meta name="description" content="Local-first desktop apps, macro-fintech research, and systems playbooks by Joshua Olatunji — GravPulse, Sentinel, Voice Paraphraser, Sprout Studio, The Yield Stack, and @okayjosh." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="EtentLabs" />
   <meta property="og:url" content="https://etentlabs.com/apps" />
-  <meta property="og:title" content="Apps — EtentLabs" />
-  <meta property="og:description" content="4 local-first desktop apps by Joshua Olatunji for macOS, Linux &amp; Windows — GravPulse, Sentinel, Voice Paraphraser, and Sprout Studio." />
-  <meta property="og:image" content="https://etentlabs.com/assets/og-card.jpg?v=1" />
-  <meta property="og:image:secure_url" content="https://etentlabs.com/assets/og-card.jpg?v=1" />
+  <meta property="og:title" content="Apps &amp; Projects — EtentLabs" />
+  <meta property="og:description" content="Local-first desktop apps, macro-fintech research, and systems playbooks by Joshua Olatunji — GravPulse, Sentinel, Voice Paraphraser, Sprout Studio, The Yield Stack, and @okayjosh." />
+  <meta property="og:image" content="https://etentlabs.com/assets/og-card.jpg?v=2" />
+  <meta property="og:image:secure_url" content="https://etentlabs.com/assets/og-card.jpg?v=2" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -19,9 +19,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@OkayJoshDev" />
   <meta name="twitter:creator" content="@OkayJoshDev" />
-  <meta name="twitter:title" content="Apps — EtentLabs" />
-  <meta name="twitter:description" content="4 local-first desktop apps by Joshua Olatunji for macOS, Linux &amp; Windows — GravPulse, Sentinel, Voice Paraphraser, and Sprout Studio." />
-  <meta name="twitter:image" content="https://etentlabs.com/assets/og-card.jpg?v=1" />
+  <meta name="twitter:title" content="Apps &amp; Projects — EtentLabs" />
+  <meta name="twitter:description" content="Local-first desktop apps, macro-fintech research, and systems playbooks by Joshua Olatunji — GravPulse, Sentinel, Voice Paraphraser, Sprout Studio, The Yield Stack, and @okayjosh." />
+  <meta name="twitter:image" content="https://etentlabs.com/assets/og-card.jpg?v=2" />
   <meta name="twitter:image:alt" content="EtentLabs — Local-first apps by Joshua Olatunji: GravPulse, Sentinel, Voice Paraphraser, and Sprout Studio" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#ffffff" />
@@ -58,17 +58,18 @@
   <main>
     <section class="apps-hero">
       <h1 class="apps-title">Quality Crafted Apps</h1>
-      <p class="inline-stats">4 apps &nbsp;·&nbsp; Local-first &nbsp;·&nbsp; macOS, Linux &amp; Windows &nbsp;·&nbsp; Zero tracking</p>
+      <p class="inline-stats">4 desktop apps &nbsp;·&nbsp; 2 research &amp; portfolio hubs &nbsp;·&nbsp; Local-first &nbsp;·&nbsp; Zero tracking</p>
       <div class="filter-pills" role="group" aria-label="Filter apps">
         <button class="soft-pill" type="button" data-filter="all" aria-pressed="true">All</button>
         <button class="soft-pill" type="button" data-filter="free" aria-pressed="false">Free</button>
         <button class="soft-pill" type="button" data-filter="paid" aria-pressed="false">Paid</button>
         <button class="soft-pill" type="button" data-filter="dev" aria-pressed="false">Dev Tools</button>
         <button class="soft-pill" type="button" data-filter="learn" aria-pressed="false">Learning</button>
+        <button class="soft-pill" type="button" data-filter="research" aria-pressed="false">Research</button>
       </div>
     </section>
 
-    <section class="apps-section">
+    <section class="apps-section" data-filter-section>
       <div class="wrap">
         <h2 class="section-heading">Featured</h2>
         <div class="sindre-app-grid">
@@ -140,6 +141,43 @@
       </div>
     </section>
 
+    <section class="apps-section" data-filter-section>
+      <div class="wrap">
+        <h2 class="section-heading">Research &amp; Portfolio</h2>
+        <div class="sindre-app-grid">
+          <a class="sindre-app-card" data-tags="free research" href="https://yieldstack.etentlabs.com/" target="_blank" rel="noopener">
+            <div class="app-squircle">
+              <img src="assets/icon-yieldstack.png" alt="The Yield Stack icon" />
+            </div>
+            <div class="sindre-app-info">
+              <h3>The Yield Stack</h3>
+              <p>Macro-fintech monographs on capital &amp; settlement rails</p>
+              <div class="tiny-tags">
+                <span class="tiny-tag">Free</span>
+                <span class="tiny-tag">Research</span>
+                <span class="tiny-tag">Fintech Rails</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="sindre-app-card" data-tags="free research dev" href="https://okayjosh.github.io/" target="_blank" rel="noopener">
+            <div class="app-squircle">
+              <img src="assets/icon-okayjosh.png" alt="Joshua Olatunji (@okayjosh) icon" />
+            </div>
+            <div class="sindre-app-info">
+              <h3>Joshua Olatunji (@okayjosh)</h3>
+              <p>Distributed systems portfolio, playbooks &amp; scripts</p>
+              <div class="tiny-tags">
+                <span class="tiny-tag">Portfolio</span>
+                <span class="tiny-tag">Playbooks</span>
+                <span class="tiny-tag">Changelogs</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="apps-section">
       <div class="wrap">
         <h2 class="section-heading">Better Together</h2>
@@ -177,6 +215,7 @@
             <li><a href="https://sentinel.etentlabs.com">Sentinel</a></li>
             <li><a href="https://voice.etentlabs.com">Voice Paraphraser</a></li>
             <li><a href="https://sprout.etentlabs.com">Sprout Studio</a></li>
+            <li><a href="https://yieldstack.etentlabs.com/">The Yield Stack</a></li>
           </ul>
         </div>
         <div>
@@ -192,6 +231,7 @@
           <ul>
             <li><a href="about.html">About Me</a></li>
             <li><a href="now.html">Now</a></li>
+            <li><a href="https://okayjosh.github.io/">Portfolio (@okayjosh)</a></li>
             <li><a href="https://github.com/OkayJosh">Open Source</a></li>
           </ul>
         </div>
