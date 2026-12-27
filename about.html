@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — EtentLabs</title>
+  <meta name="description" content="About Joshua Olatunji — systems engineer, AI researcher, and maker of EtentLabs." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">EtentLabs</a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="apps.html">Apps</a>
+          <a href="guides.html">Guides</a>
+          <a href="now.html">Now</a>
+          <a href="about.html" aria-current="page">About</a>
+        </nav>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#pilot" style="font-size:14.5px;font-weight:500;color:var(--fg-2);padding:6px 10px;">Pilot</a>
+        <a class="nav-icon-btn" href="https://x.com/OkayJoshDev" aria-label="Contact on X">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </a>
+        <button id="searchOpen" class="nav-icon-btn" type="button" aria-label="Search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap-narrow">
+    <section class="about-head">
+      <div>
+        <h1 class="page-title" style="margin-bottom:6px;">About Joshua Olatunji</h1>
+        <p class="inline-stats" style="margin:0;">4 apps &nbsp;·&nbsp; Local-first &nbsp;·&nbsp; Distributed systems &nbsp;·&nbsp; LLM alignment</p>
+      </div>
+      <div class="about-avatar">
+        <img src="assets/avatar.jpg" alt="Joshua Olatunji" />
+      </div>
+    </section>
+
+    <section class="about-prose">
+      <p>
+        Hi, I’m Joshua. I build small, focused, local-first software at <strong>EtentLabs</strong>, on my own. By background I am a lead distributed systems engineer and ML alignment researcher—most of my career has been spent owning fintech payment pipelines, zero-downtime ledger migrations, and vulnerability-detection models where silent mistakes cost real money.
+      </p>
+      <p>
+        The <a href="apps.html">apps</a> here grew out of real bottlenecks I hit myself: tracking local AI coding tokens and cache hit rates (<a href="https://gravpulse.etentlabs.com">GravPulse</a>), gating agent PRs deterministically without LLM guesswork (<a href="https://sentinel.etentlabs.com">Sentinel</a>), practicing talks and drafts out loud offline (<a href="https://voice.etentlabs.com">Voice Paraphraser</a>), and giving a 4-year-old a calm learning desk free of timers and ads (<a href="https://sprout.etentlabs.com">Sprout Studio</a>).
+      </p>
+      <p>
+        Every tool runs offline on your machine by default. No ads, no silent cloud uploads, no forced accounts.
+      </p>
+    </section>
+
+    <div class="social-row">
+      <a class="soft-pill" href="https://x.com/OkayJoshDev" target="_blank" rel="noopener">X (Twitter)</a>
+      <a class="soft-pill" href="https://github.com/OkayJosh" target="_blank" rel="noopener">GitHub</a>
+      <a class="soft-pill" href="#pilot">7-Day Sentinel Pilot</a>
+      <a class="soft-pill" href="llms.txt">llms.txt</a>
+    </div>
+
+    <a class="now-preview" href="now.html">
+      <div>
+        <div style="display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--blue);margin-bottom:4px;">
+          <span class="green-dot"></span> Now
+        </div>
+        <div style="font-size:14.5px;color:var(--fg);">
+          Opening the first 3 team slots for the 7-day Sentinel pilot, wiring Voice Paraphraser checkout, and expanding GravPulse log adapters.
+        </div>
+      </div>
+      <span style="color:var(--fg-3);font-size:20px;">›</span>
+    </a>
+
+    <div class="filter-pills" style="justify-content:flex-start;margin-bottom:36px;">
+      <a class="soft-pill" href="#beliefs">Beliefs</a>
+      <a class="soft-pill" href="#pilot">7-Day Pilot</a>
+    </div>
+
+    <section id="beliefs" style="margin-bottom:40px;">
+      <h2 class="section-heading">Some Things I Believe</h2>
+      <ul class="about-list">
+        <li><strong>Inspect the output.</strong> Green vibes from an LLM are not verification; deterministic checks and human judgment decide pass or fail.</li>
+        <li><strong>Local-first by default.</strong> Your code logs, voice takes, and kids’ progress stay on your disk.</li>
+        <li><strong>Not a company, just craft.</strong> Small tools that solve one problem cleanly beat bloated platforms.</li>
+        <li><strong>Shorten the loop for humans.</strong> Software should make people sharper, not passive rubber stamps.</li>
+      </ul>
+    </section>
+
+    <section id="pilot" style="padding-bottom:12px;">
+      <h2 class="section-heading">7-Day Sentinel Pilot</h2>
+      <p class="about-prose" style="color:var(--fg-2);margin:0 0 12px;">
+        If your team ships with Claude Code, Codex, or Antigravity and PR review has turned into repeating the same comments, I run scoped 7-day pilots on one production repository: AST profiling, historical PR backtesting, and pre-flight MCP setup. Message <a href="https://x.com/OkayJoshDev" style="text-decoration:underline;">@OkayJoshDev on X</a> with “GATE” if you want to test it on your repo.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>Apps</h4>
+          <ul>
+            <li><a href="apps.html">All Apps</a></li>
+            <li><a href="https://gravpulse.etentlabs.com">GravPulse</a></li>
+            <li><a href="https://sentinel.etentlabs.com">Sentinel</a></li>
+            <li><a href="https://voice.etentlabs.com">Voice Paraphraser</a></li>
+            <li><a href="https://sprout.etentlabs.com">Sprout Studio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="about.html#pilot">7-Day Sentinel Pilot</a></li>
+            <li><a href="llms.txt">llms.txt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="now.html">Now</a></li>
+            <li><a href="https://github.com/OkayJosh">Open Source</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul>
+            <li><a href="https://x.com/OkayJoshDev">X (Twitter)</a></li>
+            <li><a href="https://github.com/OkayJosh">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="searchDialog" class="search-dialog" closedby="any" aria-label="Search EtentLabs">
+    <div class="search-top">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--fg-3);"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="searchInput" class="search-input" type="search" placeholder="Search apps and guides…" autocomplete="off" />
+    </div>
+    <div id="searchBody" class="search-body"></div>
+    <div class="search-foot">
+      <span>Not what you need? Ask <a href="https://chatgpt.com/?q=Read+https%3A%2F%2Fetentlabs.com%2Fllms.txt+and+summarize+the+apps&hints=search" target="_blank" rel="noopener">ChatGPT</a> or <a href="https://claude.ai/new?q=Read+https%3A%2F%2Fetentlabs.com%2Fllms.txt+and+summarize+the+apps" target="_blank" rel="noopener">Claude</a> about my apps.</span>
+      <span style="color:var(--fg-3);">Esc</span>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

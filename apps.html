@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apps — EtentLabs</title>
+  <meta name="description" content="Small, focused, local-first apps by Joshua Olatunji." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">EtentLabs</a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="apps.html" aria-current="page">Apps</a>
+          <a href="guides.html">Guides</a>
+          <a href="now.html">Now</a>
+          <a href="about.html">About</a>
+        </nav>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="about.html#pilot" style="font-size:14.5px;font-weight:500;color:var(--fg-2);padding:6px 10px;">Pilot</a>
+        <a class="nav-icon-btn" href="https://x.com/OkayJoshDev" aria-label="Contact on X">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </a>
+        <button id="searchOpen" class="nav-icon-btn" type="button" aria-label="Search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="apps-hero">
+      <h1 class="apps-title">Quality Crafted Apps</h1>
+      <p class="inline-stats">4 apps &nbsp;·&nbsp; Local-first &nbsp;·&nbsp; macOS, Linux &amp; Windows &nbsp;·&nbsp; Zero tracking</p>
+      <div class="filter-pills" role="group" aria-label="Filter apps">
+        <button class="soft-pill" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="soft-pill" type="button" data-filter="free" aria-pressed="false">Free</button>
+        <button class="soft-pill" type="button" data-filter="paid" aria-pressed="false">Paid</button>
+        <button class="soft-pill" type="button" data-filter="dev" aria-pressed="false">Dev Tools</button>
+        <button class="soft-pill" type="button" data-filter="learn" aria-pressed="false">Learning</button>
+      </div>
+    </section>
+
+    <section class="apps-section">
+      <div class="wrap">
+        <h2 class="section-heading">Featured</h2>
+        <div class="sindre-app-grid">
+          <a class="sindre-app-card" data-tags="free dev" href="https://gravpulse.etentlabs.com" target="_blank" rel="noopener">
+            <div class="app-squircle" style="background:linear-gradient(145deg,#18181b,#27272a);">
+              <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 12h4l3-7 4 14 3-7h6" stroke="#38bdf8"/>
+              </svg>
+            </div>
+            <div class="sindre-app-info">
+              <h3>GravPulse</h3>
+              <p>See where your AI coding tokens go</p>
+              <div class="tiny-tags">
+                <span class="tiny-tag">Free</span>
+                <span class="tiny-tag">MIT</span>
+                <span class="tiny-tag">Desktop</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="sindre-app-card" data-tags="paid dev" href="https://sentinel.etentlabs.com" target="_blank" rel="noopener">
+            <div class="app-squircle" style="background:linear-gradient(145deg,#1d4ed8,#1e3a8a);">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l7 3.5V12c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6.5L12 3z" stroke="#ffffff"/>
+                <path d="M9 12l2 2 4-4" stroke="#93c5fd"/>
+              </svg>
+            </div>
+            <div class="sindre-app-info">
+              <h3>Sentinel</h3>
+              <p>Deterministic PR gate for coding agents</p>
+              <div class="tiny-tags">
+                <span class="tiny-tag">Self-Host</span>
+                <span class="tiny-tag">7-Day Pilot</span>
+                <span class="tiny-tag">MCP</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="sindre-app-card" data-tags="free paid learn" href="https://voice.etentlabs.com" target="_blank" rel="noopener">
+            <div class="app-squircle">
+              <img src="assets/icon-voice.png" alt="Voice Paraphraser icon" />
+            </div>
+            <div class="sindre-app-info">
+              <h3>Voice Paraphraser</h3>
+              <p>Explain any draft in your own words</p>
+              <div class="tiny-tags">
+                <span class="tiny-tag">Free</span>
+                <span class="tiny-tag">$29 Pro</span>
+                <span class="tiny-tag">Offline</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="sindre-app-card" data-tags="free learn" href="https://sprout.etentlabs.com" target="_blank" rel="noopener">
+            <div class="app-squircle">
+              <img src="assets/icon-sprout.png" alt="Sprout Studio icon" />
+            </div>
+            <div class="sindre-app-info">
+              <h3>Sprout Studio</h3>
+              <p>Calm reading, maths &amp; writing for kids</p>
+              <div class="tiny-tags">
+                <span class="tiny-tag">Free Forever</span>
+                <span class="tiny-tag">Ages 4–10</span>
+                <span class="tiny-tag">Offline</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="apps-section">
+      <div class="wrap">
+        <h2 class="section-heading">Better Together</h2>
+        <div class="pair-grid">
+          <div class="pair-card">
+            <h3>For AI Coding</h3>
+            <p>Track local token &amp; cache waste, then gate every agent PR deterministically.</p>
+            <div class="pair-links">
+              <a href="https://gravpulse.etentlabs.com" target="_blank" rel="noopener">GravPulse</a>
+              <span style="color:var(--fg-3);">·</span>
+              <a href="https://sentinel.etentlabs.com" target="_blank" rel="noopener">Sentinel</a>
+            </div>
+          </div>
+          <div class="pair-card">
+            <h3>For Learning</h3>
+            <p>Own your ideas out loud offline, and give kids a calm daily desk.</p>
+            <div class="pair-links">
+              <a href="https://voice.etentlabs.com" target="_blank" rel="noopener">Voice Paraphraser</a>
+              <span style="color:var(--fg-3);">·</span>
+              <a href="https://sprout.etentlabs.com" target="_blank" rel="noopener">Sprout Studio</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>Apps</h4>
+          <ul>
+            <li><a href="https://gravpulse.etentlabs.com">GravPulse</a></li>
+            <li><a href="https://sentinel.etentlabs.com">Sentinel</a></li>
+            <li><a href="https://voice.etentlabs.com">Voice Paraphraser</a></li>
+            <li><a href="https://sprout.etentlabs.com">Sprout Studio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="about.html#pilot">7-Day Sentinel Pilot</a></li>
+            <li><a href="llms.txt">llms.txt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="now.html">Now</a></li>
+            <li><a href="https://github.com/OkayJosh">Open Source</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul>
+            <li><a href="https://x.com/OkayJoshDev">X (Twitter)</a></li>
+            <li><a href="https://github.com/OkayJosh">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="searchDialog" class="search-dialog" closedby="any" aria-label="Search EtentLabs">
+    <div class="search-top">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--fg-3);"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="searchInput" class="search-input" type="search" placeholder="Search apps and guides…" autocomplete="off" />
+    </div>
+    <div id="searchBody" class="search-body"></div>
+    <div class="search-foot">
+      <span>Not what you need? Ask <a href="https://chatgpt.com/?q=Read+https%3A%2F%2Fetentlabs.com%2Fllms.txt+and+summarize+the+apps&hints=search" target="_blank" rel="noopener">ChatGPT</a> or <a href="https://claude.ai/new?q=Read+https%3A%2F%2Fetentlabs.com%2Fllms.txt+and+summarize+the+apps" target="_blank" rel="noopener">Claude</a> about my apps.</span>
+      <span style="color:var(--fg-3);">Esc</span>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

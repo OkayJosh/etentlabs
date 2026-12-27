@@ -1,0 +1,19 @@
+# EtentLabs
+
+> Local-first developer, voice, and learning software built by Joshua Olatunji (@OkayJoshDev). No cloud lock-in, no ads, no tracking.
+
+## Products
+- [GravPulse](https://gravpulse.etentlabs.com/): Free MIT-licensed 4.5 MB Rust/Tauri desktop app that reads local Antigravity, Claude Code, Codex CLI, and Grok Build logs read-only to track token spend and prompt cache hit rates per repository.
+- [Sentinel](https://sentinel.etentlabs.com/): Deterministic PR review gate and coding-agent guardrail platform (FastAPI + AST profiler + 7 deterministic invariant types + pre-flight CLI & MCP server + RBAC & expiring waivers). Available self-hosted or via a 7-Day Pilot.
+- [Voice Paraphraser Studio](https://voice.etentlabs.com/): Offline desktop studio (Linux, macOS, Windows) with Cloze Recall word fade-out, local faster-whisper transcription, tough follow-up Q&A defense mode, and clean .docx export in your exact spoken voice. Free locally; $29 Founding Lifetime / $9 mo Pro.
+- [Sprout Studio](https://sprout.etentlabs.com/): Free forever, 100% offline Montessori-inspired desktop app (ages 4-10) grounded in Science of Reading (40 Dolch sight words), Singapore Math CPA progression, and Handwriting Without Tears. Zero ads, zero accounts.
+
+## Pages
+- [Home & Catalog](https://etentlabs.com/)
+- [Guides](https://etentlabs.com/guides)
+- [Now & Changelog](https://etentlabs.com/now)
+- [About & 7-Day Sentinel Pilot](https://etentlabs.com/about)
+
+## Links
+- GitHub: https://github.com/OkayJosh
+- X: https://x.com/OkayJoshDev
