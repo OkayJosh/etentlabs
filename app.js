@@ -21,14 +21,14 @@
   // Search modal (Cmd+K, /, or magnifying glass)
   const ITEMS = [
     { group: 'Featured Apps', title: 'GravPulse', sub: 'See where your AI coding tokens go', url: 'https://gravpulse.etentlabs.com', tag: 'Free · MIT' },
-    { group: 'Featured Apps', title: 'Hotpath', sub: 'Compile repeated agent scripts into skills & prune MCP bloat', url: 'https://hotpath.etentlabs.com', tag: 'Free · MIT' },
+    { group: 'Featured Apps', title: 'Hotpath', sub: 'Run agent workflows daily for $0, repair on drift & prune MCP bloat', url: 'https://hotpath.etentlabs.com', tag: 'Free · MIT' },
     { group: 'Featured Apps', title: 'Sentinel', sub: 'Deterministic PR gate & MCP guardrails', url: 'https://sentinel.etentlabs.com', tag: 'Pilot' },
     { group: 'Featured Apps', title: 'Voice Paraphraser', sub: 'Explain any draft out loud, offline', url: 'https://voice.etentlabs.com', tag: 'Free / $29' },
     { group: 'Featured Apps', title: 'Sprout Studio', sub: 'Calm reading, maths & writing for ages 4–10', url: 'https://sprout.etentlabs.com', tag: 'Free' },
     { group: 'Research & Portfolio', title: 'The Yield Stack', sub: 'Macro-fintech monographs on capital plumbing & settlement rails', url: 'https://yieldstack.etentlabs.com/', tag: 'Research' },
     { group: 'Research & Portfolio', title: 'Joshua Olatunji (@okayjosh)', sub: 'Distributed systems portfolio, engineering playbooks & scripts', url: 'https://okayjosh.github.io/', tag: 'Portfolio' },
     { group: 'Guides', title: 'Inspect Claude Code & Antigravity token spend', sub: 'GravPulse and local jq queries', url: 'guides.html#tokens', tag: 'Guide' },
-    { group: 'Guides', title: 'Turn repeated agent scripts into tested skills', sub: 'Hotpath CLI, SKILL.md & MCP pruning', url: 'guides.html#hotpath', tag: 'Guide' },
+    { group: 'Guides', title: 'Capture an agent workflow once & run it daily for $0', sub: 'Hotpath capture, schedule, repair & MCP pruning', url: 'guides.html#hotpath', tag: 'Guide' },
     { group: 'Guides', title: 'Stop coding agents from leaking keys in PRs', sub: 'Sentinel and GitHub Actions', url: 'guides.html#pr-gate', tag: 'Guide' },
     { group: 'Guides', title: 'Rehearse a draft without sounding like AI prose', sub: 'Voice Paraphraser and cue cards', url: 'guides.html#voice', tag: 'Guide' },
     { group: 'Guides', title: 'Build a 10-minute phonics & Singapore Math habit', sub: 'Sprout Studio and paper ten-frames', url: 'guides.html#sprout', tag: 'Guide' },
@@ -114,9 +114,9 @@
         domain: 'hotpath.etentlabs.com',
         url: 'https://hotpath.etentlabs.com',
         icon: 'assets/icon-hotpath.png',
-        short: 'Compile repeated agent scripts into skills',
-        desc: 'Local-first 3.4 MB Rust CLI and web studio that clusters repeated AI coding-agent commands into tested skills and trims unused MCP schemas and idle skills from your context window.',
-        tags: ['Free CLI', 'MIT', 'MCP']
+        short: 'Run agent workflows daily for $0 & 0 tokens',
+        desc: 'Your agent figures out a workflow once; Hotpath captures it into a tested local job, runs and schedules it every day after for $0 and 0 tokens with no daemon, escalates to your agent only on drift, and prunes dead MCP/skill weight.',
+        tags: ['Free CLI', 'Zero-Token', 'MIT']
       },
       {
         name: 'Sentinel',

@@ -37,16 +37,16 @@ Official profiles:
 - Category: AI Coding / Developer Tool (macOS, Linux, Windows)
 - Pricing & License: Free, MIT open source
 - Summary: Minimalist 4.5 MB Rust/Tauri desktop app that reads local Antigravity, Claude Code, Codex CLI, and Grok Build JSONL session logs read-only to track token spend per repository and warn on sub-40% prompt cache hit rates.
-- Latest release: v0.2.0 (Dec 26, 2026) — Antigravity, Claude Code, Codex CLI & Grok Build read-only log adapters + cache-hit warnings.
+- Latest release: v0.2.5 (Dec 30, 2026) — Graduated Hotpath zero-token jobs, streaks & avoided spend UI alongside read-only Antigravity, Claude Code, Codex CLI & Grok Build log adapters and cache-hit warnings.
 
 ### Hotpath
 - URL: https://hotpath.etentlabs.com/
 - Releases: https://github.com/OkayJosh/hotpath-releases/releases
 - Install: `npx @etentlabs/hotpath init`
-- Category: AI Agent Skill Compiler & MCP Context Pruner (macOS, Linux, Windows CLI + Local Web Studio)
+- Category: Zero-Token Agent Job Runner, Skill Compiler & MCP Context Pruner (macOS, Linux, Windows CLI + Local Web Studio)
 - Pricing & License: Free local CLI forever (MIT open source); Team Registry ($40/active dev/mo) & Enterprise ($50k+/yr)
-- Summary: Local-first 3.4 MB Rust CLI and web studio (`hotpath report --web`) built on `gravpulse-core`. Clusters repeated ad-hoc coding-agent commands via SimHash into tested skills (`SKILL.md` + `run.sh` + `test.sh`), prunes unused MCP schemas (`defer_loading: true` with `.bak` backups), and manages reversible skill profiles across Antigravity, Claude Code, Codex CLI, Cursor, and stdio MCP servers — 100% local SQLite with pre-write secret redaction.
-- Latest release: v0.1.0 (Dec 30, 2026) — Native Rust CLI + local web studio for script-to-skill compilation, MCP schema pruning, and cross-harness profiles.
+- Summary: Local-first 3.4 MB Rust CLI and web studio (`hotpath report --web`) built on `gravpulse-core`. Your agent figures out a workflow once; Hotpath captures the working session (or SimHash-clustered repeated commands) into a tested `.hotpath/skills/<slug>/` bundle (`SKILL.md` + `run.sh` + `test.sh`), runs and schedules it daily via OS-native timers with zero daemon for $0 and 0 tokens (`hotpath run`, `hotpath schedule`), escalates to the agent only on drift with a minimal redacted diff (`hotpath repair`), logs avoided spend & streaks to `~/.hotpath/telemetry.db` for GravPulse Desktop, and prunes unused MCP schemas (`defer_loading: true` with `.bak` backups) and idle skills across Antigravity, Claude Code, Codex CLI, Cursor, and stdio MCP servers — 100% local SQLite with pre-write secret redaction.
+- Latest release: v0.2.0 (Dec 30, 2026) — Zero-token job capture, run, OS-native scheduling (no daemon), escalate-on-drift repair, MCP pruning, and GravPulse savings telemetry.
 
 ### Sentinel
 - URL: https://sentinel.etentlabs.com/
@@ -93,7 +93,7 @@ Official profiles:
 ## 4. Guides (https://etentlabs.com/guides)
 
 1. **Inspect Claude Code & Antigravity Token Spend per Repo** (https://etentlabs.com/guides#tokens): Query local JSONL session logs with `jq` to inspect uncached inputs, or open GravPulse to group spend by repository and catch sub-40% prompt cache hits automatically.
-2. **Turn Repeated Agent Scripts into Tested Skills & Trim MCP Bloat** (https://etentlabs.com/guides#hotpath): Audit shell history and disable unused MCP servers by hand, or run `npx @etentlabs/hotpath init` to cluster repeated commands into `SKILL.md` + `run.sh` + `test.sh` and defer idle MCP schemas locally.
+2. **Capture an Agent Workflow Once & Run It Daily for $0** (https://etentlabs.com/guides#hotpath): Copy working agent commands into a shell script and cron job by hand, or run `hotpath capture --last-session --test` and `hotpath schedule` to run workflows daily for 0 tokens, escalate to your agent only on drift with `hotpath repair`, and prune dead MCP schemas locally.
 3. **Stop Coding Agents from Leaking Keys or Skipping Tests** (https://etentlabs.com/guides#pr-gate): Block sensitive patterns with a custom GitHub Action diff script, or connect Sentinel over MCP so coding agents check diffs against approved AST invariants before opening a pull request.
 4. **Turn an AI Draft into Your Own Words Before a Talk** (https://etentlabs.com/guides#voice): Cover the page, jot three keywords on an index card, and record a voice memo — or drop the document into Voice Paraphraser for Cloze Recall fade-out, offline Whisper transcription, and Q&A defense.
 5. **Build a 10-Minute Phonics & Singapore Math Habit** (https://etentlabs.com/guides#sprout): Split ten minutes across wooden letter tiles, a hand-drawn 2x5 ten-frame, and stroke tracing — or use the free offline Sprout Studio desktop app with zero timers, ads, or accounts.
@@ -104,5 +104,5 @@ Official profiles:
 
 ## 5. Better Together Workflows
 
-- **For AI Coding:** Track local token & cache waste with GravPulse (https://gravpulse.etentlabs.com/), compile repeated agent scripts into tested skills and prune unused MCP schemas with Hotpath (https://hotpath.etentlabs.com/), then gate every agent PR deterministically with Sentinel (https://sentinel.etentlabs.com/).
+- **For AI Coding:** Track local token waste & graduated savings with GravPulse (https://gravpulse.etentlabs.com/), capture working agent workflows into zero-token daily jobs and prune unused MCP schemas with Hotpath (https://hotpath.etentlabs.com/), then gate every agent PR deterministically with Sentinel (https://sentinel.etentlabs.com/).
 - **For Learning:** Own your ideas out loud offline with Voice Paraphraser (https://voice.etentlabs.com/), and give kids ages 4-10 a calm daily desk with Sprout Studio (https://sprout.etentlabs.com/).
