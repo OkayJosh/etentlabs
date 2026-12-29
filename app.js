@@ -187,7 +187,6 @@
               <div class="pzc-domain">${p.domain}</div>
             </div>
           </div>
-          <span class="pzc-badge">ZOOM 1.15× · ${activeIdx + 1} / ${PRODUCTS.length}</span>
         </div>
         <p class="pzc-desc">${p.desc}</p>
         <div class="pzc-foot">

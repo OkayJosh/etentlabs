@@ -1504,17 +1504,6 @@ body.pulse-state-zoom .home-stage {
   margin-top: 2px;
 }
 
-.pzc-badge {
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--blue);
-  background: rgba(0, 102, 255, 0.08);
-  padding: 5px 10px;
-  border-radius: 9999px;
-  white-space: nowrap;
-}
-
 .pzc-desc {
   margin: 0 0 20px;
   font-size: 15px;
