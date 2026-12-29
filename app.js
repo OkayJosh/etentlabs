@@ -21,16 +21,18 @@
   // Search modal (Cmd+K, /, or magnifying glass)
   const ITEMS = [
     { group: 'Featured Apps', title: 'GravPulse', sub: 'See where your AI coding tokens go', url: 'https://gravpulse.etentlabs.com', tag: 'Free · MIT' },
+    { group: 'Featured Apps', title: 'Hotpath', sub: 'Compile repeated agent scripts into skills & prune MCP bloat', url: 'https://hotpath.etentlabs.com', tag: 'Free · MIT' },
     { group: 'Featured Apps', title: 'Sentinel', sub: 'Deterministic PR gate & MCP guardrails', url: 'https://sentinel.etentlabs.com', tag: 'Pilot' },
     { group: 'Featured Apps', title: 'Voice Paraphraser', sub: 'Explain any draft out loud, offline', url: 'https://voice.etentlabs.com', tag: 'Free / $29' },
     { group: 'Featured Apps', title: 'Sprout Studio', sub: 'Calm reading, maths & writing for ages 4–10', url: 'https://sprout.etentlabs.com', tag: 'Free' },
     { group: 'Research & Portfolio', title: 'The Yield Stack', sub: 'Macro-fintech monographs on capital plumbing & settlement rails', url: 'https://yieldstack.etentlabs.com/', tag: 'Research' },
     { group: 'Research & Portfolio', title: 'Joshua Olatunji (@okayjosh)', sub: 'Distributed systems portfolio, engineering playbooks & scripts', url: 'https://okayjosh.github.io/', tag: 'Portfolio' },
     { group: 'Guides', title: 'Inspect Claude Code & Antigravity token spend', sub: 'GravPulse and local jq queries', url: 'guides.html#tokens', tag: 'Guide' },
+    { group: 'Guides', title: 'Turn repeated agent scripts into tested skills', sub: 'Hotpath CLI, SKILL.md & MCP pruning', url: 'guides.html#hotpath', tag: 'Guide' },
     { group: 'Guides', title: 'Stop coding agents from leaking keys in PRs', sub: 'Sentinel and GitHub Actions', url: 'guides.html#pr-gate', tag: 'Guide' },
     { group: 'Guides', title: 'Rehearse a draft without sounding like AI prose', sub: 'Voice Paraphraser and cue cards', url: 'guides.html#voice', tag: 'Guide' },
     { group: 'Guides', title: 'Build a 10-minute phonics & Singapore Math habit', sub: 'Sprout Studio and paper ten-frames', url: 'guides.html#sprout', tag: 'Guide' },
-    { group: 'Browse', title: 'All Apps', sub: '4 local-first tools for macOS, Linux & Windows', url: 'apps.html', tag: '/apps' },
+    { group: 'Browse', title: 'All Apps', sub: '5 local-first tools for macOS, Linux & Windows', url: 'apps.html', tag: '/apps' },
     { group: 'Browse', title: 'Now', sub: 'What I am building and shipping right now', url: 'now.html', tag: '/now' },
     { group: 'Browse', title: 'About', sub: 'Joshua Olatunji, principles & 7-day Sentinel pilot', url: 'about.html', tag: '/about' }
   ];
@@ -106,6 +108,15 @@
         short: 'See where your AI coding tokens go',
         desc: 'Free MIT-licensed desktop app that reads local Antigravity, Claude Code, Codex CLI, and Grok Build logs read-only to track token spend and prompt cache hit rates per repo.',
         tags: ['Free', 'MIT', 'Desktop']
+      },
+      {
+        name: 'Hotpath',
+        domain: 'hotpath.etentlabs.com',
+        url: 'https://hotpath.etentlabs.com',
+        icon: 'assets/icon-hotpath.png',
+        short: 'Compile repeated agent scripts into skills',
+        desc: 'Local-first 3.4 MB Rust CLI and web studio that clusters repeated AI coding-agent commands into tested skills and trims unused MCP schemas and idle skills from your context window.',
+        tags: ['Free CLI', 'MIT', 'MCP']
       },
       {
         name: 'Sentinel',
@@ -290,7 +301,7 @@
     layoutOrbit();
     requestAnimationFrame(tickOrbit);
 
-    // Scroll over the pulsing orb or scroll away from the floating overlay -> Zoom-In Lens cycling all 6 products
+    // Scroll over the pulsing orb or scroll away from the floating overlay -> Zoom-In Lens cycling all 7 products
     const handleWheel = (e) => {
       if (dialog?.open) return;
       const now = Date.now();
@@ -351,7 +362,7 @@
     });
 
     renderZoom(0);
-    // Start directly in the floating 6-app constellation on desktop
+    // Start directly in the floating 7-app constellation on desktop
     if (window.innerWidth > 1020) {
       setState('float');
     }

@@ -1436,6 +1436,7 @@ body.pulse-state-zoom .home-stage {
 .pulse-depth-sq[data-depth="2"] { top: 48vh; left: 6vw; transform: scale(0.78); }
 .pulse-depth-sq[data-depth="3"] { bottom: 16vh; left: 13vw; transform: scale(0.85); }
 .pulse-depth-sq[data-depth="4"] { bottom: 16vh; right: 13vw; transform: scale(0.86); }
+.pulse-depth-sq[data-depth="5"] { top: 48vh; right: 6vw; transform: scale(0.80); }
 
 .pulse-zoom-card {
   position: relative;
