@@ -86,4 +86,275 @@
   });
 
   if (location.hash === '#search') open();
+
+  // Floating Pulsing App Overlay on Landing Page (Zero added page height)
+  const overlay = document.getElementById('pulseOverlay');
+  const fab = document.getElementById('pulseFab');
+  const fabBtn = document.getElementById('pulseFabBtn');
+  const floatCardsHost = document.getElementById('pulseFloatCards');
+  const depthIconsHost = document.getElementById('pulseDepthIcons');
+  const zoomCardHost = document.getElementById('pulseZoomCard');
+  const zoomDockHost = document.getElementById('pulseZoomDock');
+
+  if (overlay && fab && fabBtn && floatCardsHost && zoomCardHost && zoomDockHost) {
+    const PRODUCTS = [
+      {
+        name: 'GravPulse',
+        domain: 'gravpulse.etentlabs.com',
+        url: 'https://gravpulse.etentlabs.com',
+        icon: 'assets/icon-gravpulse.png',
+        short: 'See where your AI coding tokens go',
+        desc: 'Free MIT-licensed desktop app that reads local Antigravity, Claude Code, Codex CLI, and Grok Build logs read-only to track token spend and prompt cache hit rates per repo.',
+        tags: ['Free', 'MIT', 'Desktop']
+      },
+      {
+        name: 'Sentinel',
+        domain: 'sentinel.etentlabs.com',
+        url: 'https://sentinel.etentlabs.com',
+        icon: 'assets/icon-sentinel.png',
+        short: 'Deterministic PR gate for coding agents',
+        desc: 'Deterministic PR review gate and MCP guardrails for coding agents. Enforce repo invariants and stop leaked keys before merge with a 7-day self-hosted pilot.',
+        tags: ['Self-Host', '7-Day Pilot', 'MCP']
+      },
+      {
+        name: 'Voice Paraphraser',
+        domain: 'voice.etentlabs.com',
+        url: 'https://voice.etentlabs.com',
+        icon: 'assets/icon-voice.png',
+        short: 'Explain any draft in your own words',
+        desc: 'Offline desktop studio with Cloze Recall fade-out, local Whisper transcription, Q&A defense mode, and clean .docx export so every draft sounds unmistakably like you.',
+        tags: ['Free', '$29 Pro', 'Offline']
+      },
+      {
+        name: 'Sprout Studio',
+        domain: 'sprout.etentlabs.com',
+        url: 'https://sprout.etentlabs.com',
+        icon: 'assets/icon-sprout.png',
+        short: 'Calm reading, maths & writing for kids',
+        desc: 'Free, 100% offline Montessori-inspired reading, Singapore Math, handwriting, and Olympiad reasoning desktop studio crafted for ages 4–10.',
+        tags: ['Free Forever', 'Ages 4–10', 'Offline']
+      },
+      {
+        name: 'The Yield Stack',
+        domain: 'yieldstack.etentlabs.com',
+        url: 'https://yieldstack.etentlabs.com/',
+        icon: 'assets/icon-yieldstack.png',
+        short: 'Macro-fintech monographs on capital rails',
+        desc: 'Institutional-grade macro-fintech research monographs on capital plumbing, sovereign settlement rails, and programmable treasury infrastructure.',
+        tags: ['Free', 'Research', 'Fintech Rails']
+      },
+      {
+        name: '@okayjosh',
+        domain: 'okayjosh.github.io',
+        url: 'https://okayjosh.github.io/',
+        icon: 'assets/icon-okayjosh.png',
+        short: 'Distributed systems playbooks & scripts',
+        desc: 'Distributed systems, fintech rails, and ML alignment portfolio featuring engineering playbooks, ADR templates, changelogs, and open-source scripts.',
+        tags: ['Portfolio', 'Playbooks', 'Changelogs']
+      }
+    ];
+
+    let state = 'idle'; // 'idle' | 'float' | 'zoom'
+    let activeIdx = 0;
+    let wheelLockUntil = 0;
+
+    // Render floating constellation cards once
+    floatCardsHost.innerHTML = PRODUCTS.map((p, idx) => `
+      <a class="pulse-float-card${idx === 0 ? ' is-active' : ''}" data-slot="${idx}" data-idx="${idx}" href="${p.url}" target="_blank" rel="noopener">
+        <div class="pulse-card-sq"><img src="${p.icon}" alt="${p.name} icon" /></div>
+        <div class="pulse-card-info">
+          <h3>${p.name}${idx === 0 ? ' <span class="pulse-hint-dot" aria-hidden="true"></span>' : ''}</h3>
+          <p>${p.short}</p>
+          <div class="tiny-tags">${p.tags.map(t => `<span class="tiny-tag">${t}</span>`).join('')}</div>
+        </div>
+      </a>
+    `).join('');
+
+    const renderZoom = (idx) => {
+      activeIdx = (idx + PRODUCTS.length) % PRODUCTS.length;
+      const p = PRODUCTS[activeIdx];
+
+      zoomCardHost.style.animation = 'none';
+      void zoomCardHost.offsetWidth;
+      zoomCardHost.style.animation = '';
+
+      zoomCardHost.innerHTML = `
+        <div class="pzc-top">
+          <div class="pzc-brand">
+            <div class="pzc-sq"><img src="${p.icon}" alt="${p.name} icon" /></div>
+            <div>
+              <h2 class="pzc-title">${p.name}</h2>
+              <div class="pzc-domain">${p.domain}</div>
+            </div>
+          </div>
+          <span class="pzc-badge">ZOOM 1.15× · ${activeIdx + 1} / ${PRODUCTS.length}</span>
+        </div>
+        <p class="pzc-desc">${p.desc}</p>
+        <div class="pzc-foot">
+          <div class="tiny-tags">${p.tags.map(t => `<span class="tiny-tag">${t}</span>`).join('')}</div>
+          <a class="pzc-cta" href="${p.url}" target="_blank" rel="noopener">Open ${p.name} →</a>
+        </div>
+      `;
+
+      const others = PRODUCTS.filter((_, i) => i !== activeIdx);
+      depthIconsHost.innerHTML = others.map((o, i) => `
+        <div class="pulse-depth-sq" data-depth="${i}"><img src="${o.icon}" alt="" /></div>
+      `).join('');
+
+      zoomDockHost.innerHTML = PRODUCTS.map((item, i) => `
+        <button type="button" class="pulse-dock-btn${i === activeIdx ? ' is-active' : ''}" data-dock-idx="${i}" role="tab" aria-selected="${i === activeIdx}" aria-label="${item.name}">
+          <img src="${item.icon}" alt="${item.name}" />
+        </button>
+      `).join('');
+
+      zoomDockHost.querySelectorAll('[data-dock-idx]').forEach(btn => {
+        btn.addEventListener('click', () => renderZoom(Number(btn.getAttribute('data-dock-idx'))));
+      });
+    };
+
+    const setState = (next) => {
+      if (state === next) return;
+      state = next;
+      overlay.setAttribute('data-state', state);
+      overlay.setAttribute('aria-hidden', String(state === 'idle'));
+      fab.setAttribute('data-state', state);
+      fabBtn.setAttribute('aria-expanded', String(state !== 'idle'));
+      document.body.classList.toggle('pulse-state-float', state === 'float');
+      document.body.classList.toggle('pulse-state-zoom', state === 'zoom');
+      if (state === 'zoom') renderZoom(activeIdx);
+    };
+
+    // Hover over pulsing launcher blooms the floating overlay
+    fabBtn.addEventListener('mouseenter', () => {
+      if (state === 'idle') setState('float');
+    });
+
+    // Click toggles idle -> float -> idle
+    fabBtn.addEventListener('click', () => {
+      setState(state === 'idle' ? 'float' : 'idle');
+    });
+
+    // Hovering a floating card pauses orbit and updates active focus
+    let orbitAngle = -Math.PI * 0.78;
+    let orbitPaused = false;
+    let lastTick = performance.now();
+    const floatCardEls = Array.from(floatCardsHost.querySelectorAll('.pulse-float-card'));
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    floatCardEls.forEach(card => {
+      card.addEventListener('mouseenter', () => {
+        orbitPaused = true;
+        activeIdx = Number(card.getAttribute('data-idx'));
+        floatCardEls.forEach(c => c.classList.toggle('is-active', c === card));
+      });
+      card.addEventListener('mouseleave', () => {
+        orbitPaused = false;
+      });
+    });
+
+    const layoutOrbit = () => {
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      if (vw <= 1020) {
+        floatCardEls.forEach(card => { card.style.transform = ''; });
+        return;
+      }
+      const cx = vw * 0.5;
+      const cy = vh * 0.51;
+      const cardW = 288;
+      const cardH = 122;
+      const rx = Math.min(vw * 0.375, Math.max(360, cx - cardW * 0.5 - 28));
+      const ry = Math.min(vh * 0.34, Math.max(230, cy - cardH * 0.5 - 78));
+
+      floatCardEls.forEach((card, i) => {
+        const theta = orbitAngle + (i / floatCardEls.length) * Math.PI * 2;
+        const x = cx + Math.cos(theta) * rx - cardW * 0.5;
+        const y = cy + Math.sin(theta) * ry - cardH * 0.5;
+        const depthScale = 0.965 + 0.05 * ((Math.sin(theta) + 1) * 0.5);
+        const isHovered = orbitPaused && i === activeIdx;
+        const scale = isHovered ? 1.05 : depthScale;
+        card.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${scale.toFixed(3)})`;
+      });
+    };
+
+    const tickOrbit = (now) => {
+      const dt = Math.min(0.05, (now - lastTick) / 1000);
+      lastTick = now;
+      if (state === 'float' && !orbitPaused && !prefersReduced && window.innerWidth > 1020) {
+        orbitAngle += dt * 0.16; // calm self-rotation (~39s per full orbit)
+        layoutOrbit();
+      }
+      requestAnimationFrame(tickOrbit);
+    };
+
+    window.addEventListener('resize', layoutOrbit);
+    layoutOrbit();
+    requestAnimationFrame(tickOrbit);
+
+    // Scroll over the pulsing orb or scroll away from the floating overlay -> Zoom-In Lens cycling all 6 products
+    const handleWheel = (e) => {
+      if (dialog?.open) return;
+      const now = Date.now();
+      if (state === 'idle') {
+        // If wheeling directly over the pulsing orb, open float
+        if (fab.contains(e.target)) {
+          e.preventDefault();
+          wheelLockUntil = now + 260;
+          setState('float');
+        }
+        return;
+      }
+      e.preventDefault();
+      if (now < wheelLockUntil) return;
+      if (Math.abs(e.deltaY) < 12) return;
+      wheelLockUntil = now + 280;
+
+      if (state === 'float') {
+        if (e.deltaY > 0) {
+          setState('zoom');
+        } else {
+          setState('idle');
+        }
+      } else if (state === 'zoom') {
+        if (e.deltaY > 0) {
+          renderZoom(activeIdx + 1);
+        } else if (activeIdx === 0) {
+          setState('float');
+        } else {
+          renderZoom(activeIdx - 1);
+        }
+      }
+    };
+
+    window.addEventListener('wheel', handleWheel, { passive: false });
+
+    // Close triggers
+    overlay.querySelectorAll('[data-pulse-close]').forEach(el => {
+      el.addEventListener('click', () => setState('idle'));
+    });
+
+    // Keyboard navigation when overlay is active
+    document.addEventListener('keydown', (e) => {
+      if (state === 'idle' || dialog?.open) return;
+      if (e.key === 'Escape') {
+        setState(state === 'zoom' ? 'float' : 'idle');
+      } else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+        e.preventDefault();
+        if (state === 'float') setState('zoom');
+        else renderZoom(activeIdx + 1);
+      } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (state === 'zoom') {
+          if (activeIdx === 0) setState('float');
+          else renderZoom(activeIdx - 1);
+        }
+      }
+    });
+
+    renderZoom(0);
+    // Start directly in the floating 6-app constellation on desktop
+    if (window.innerWidth > 1020) {
+      setState('float');
+    }
+  }
 })();

@@ -183,6 +183,52 @@
     </div>
   </dialog>
 
+  <!-- Floating Pulsing App Overlay (Zero added page height) -->
+  <div id="pulseOverlay" class="pulse-overlay" data-state="idle" aria-hidden="true">
+    <div class="pulse-overlay-backdrop" data-pulse-close></div>
+    <div class="pulse-overlay-aura" aria-hidden="true"></div>
+
+    <!-- Constellation / Floating Cards Layer (State: float) -->
+    <div class="pulse-constellation" role="dialog" aria-label="EtentLabs Apps Overlay">
+      <svg class="pulse-orbit-svg" viewBox="0 0 1100 680" fill="none" aria-hidden="true">
+        <ellipse cx="550" cy="340" rx="450" ry="260" stroke="rgba(0,102,255,0.14)" stroke-width="1.25" stroke-dasharray="5 5"/>
+        <ellipse cx="550" cy="340" rx="310" ry="180" stroke="rgba(79,70,229,0.10)" stroke-width="1"/>
+      </svg>
+      <div id="pulseFloatCards" class="pulse-float-cards"></div>
+      <div class="pulse-overlay-hint">
+        <span class="pulse-hint-dot" aria-hidden="true"></span>
+        <span>Scroll to zoom into each product · Esc to close</span>
+      </div>
+    </div>
+
+    <!-- Zoom-In Spotlight Layer (State: zoom) -->
+    <div class="pulse-zoom-stage" role="dialog" aria-label="EtentLabs Product Zoom Spotlight">
+      <div id="pulseDepthIcons" class="pulse-depth-icons" aria-hidden="true"></div>
+      <div id="pulseZoomCard" class="pulse-zoom-card"></div>
+      <div id="pulseZoomDock" class="pulse-zoom-dock" role="tablist" aria-label="Switch product"></div>
+      <button type="button" class="pulse-zoom-close" data-pulse-close aria-label="Close overlay">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        Close
+      </button>
+    </div>
+  </div>
+
+  <!-- Floating Pulsing App Launcher -->
+  <div id="pulseFab" class="pulse-fab" data-state="idle">
+    <span class="pulse-fab-tooltip"><span class="pulse-hint-dot" aria-hidden="true"></span>Explore 6 apps</span>
+    <button id="pulseFabBtn" class="pulse-fab-btn" type="button" aria-label="Explore 6 EtentLabs apps" aria-expanded="false" aria-controls="pulseOverlay">
+      <span class="pulse-ring pulse-ring-3" aria-hidden="true"></span>
+      <span class="pulse-ring pulse-ring-2" aria-hidden="true"></span>
+      <span class="pulse-ring pulse-ring-1" aria-hidden="true"></span>
+      <span class="pulse-fab-core">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M5 12h3.5l2-5.5 3 11L16 12h3" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="pulse-fab-count">6</span>
+      </span>
+    </button>
+  </div>
+
   <script src="app.js"></script>
 </body>
 </html>
