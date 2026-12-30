@@ -1214,17 +1214,22 @@ body.pulse-state-zoom .home-stage {
   z-index: 50;
   pointer-events: none;
   opacity: 0;
-  transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  visibility: hidden;
+  transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 280ms;
 }
 
 .pulse-overlay[data-state="float"] {
   pointer-events: none;
   opacity: 1;
+  visibility: visible;
+  transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0s;
 }
 
 .pulse-overlay[data-state="zoom"] {
   pointer-events: auto;
   opacity: 1;
+  visibility: visible;
+  transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0s;
 }
 
 .pulse-overlay-backdrop {
@@ -1258,16 +1263,22 @@ body.pulse-state-zoom .home-stage {
   position: absolute;
   inset: 0;
   opacity: 0;
+  visibility: hidden;
   transform: scale(0.94);
   pointer-events: none;
   transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1),
-              transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+              transform 360ms cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 0s linear 300ms;
 }
 
 .pulse-overlay[data-state="float"] .pulse-constellation {
   opacity: 1;
+  visibility: visible;
   transform: scale(1);
   pointer-events: none;
+  transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 360ms cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 0s linear 0s;
 }
 
 .pulse-orbit-svg {
@@ -1296,7 +1307,7 @@ body.pulse-state-zoom .home-stage {
   position: absolute;
   top: 0;
   left: 0;
-  pointer-events: auto;
+  pointer-events: none;
   width: 288px;
   background: rgba(255, 255, 255, 0.88);
   backdrop-filter: blur(18px);
@@ -1312,6 +1323,10 @@ body.pulse-state-zoom .home-stage {
   transition: box-shadow 220ms ease,
               border-color 220ms ease,
               background-color 220ms ease;
+}
+
+.pulse-overlay[data-state="float"] .pulse-float-card {
+  pointer-events: auto;
 }
 
 [data-theme="dark"] .pulse-float-card {
@@ -1394,16 +1409,22 @@ body.pulse-state-zoom .home-stage {
   justify-content: center;
   padding: 24px;
   opacity: 0;
+  visibility: hidden;
   transform: scale(0.88);
   pointer-events: none;
   transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1),
-              transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+              transform 360ms cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 0s linear 300ms;
 }
 
 .pulse-overlay[data-state="zoom"] .pulse-zoom-stage {
   opacity: 1;
+  visibility: visible;
   transform: scale(1);
   pointer-events: auto;
+  transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 360ms cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 0s linear 0s;
 }
 
 .pulse-depth-icons {
@@ -1619,6 +1640,15 @@ body.pulse-state-zoom .home-stage {
   .pulse-depth-icons {
     display: none;
   }
+  .pulse-overlay[data-state="float"] .pulse-overlay-backdrop {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    pointer-events: auto;
+  }
+  [data-theme="dark"] .pulse-overlay[data-state="float"] .pulse-overlay-backdrop {
+    background: rgba(17, 17, 19, 0.82);
+  }
   .pulse-float-cards {
     position: absolute;
     inset: 76px 16px 84px;
@@ -1627,6 +1657,9 @@ body.pulse-state-zoom .home-stage {
     gap: 12px;
     align-content: center;
     overflow-y: auto;
+    pointer-events: none;
+  }
+  .pulse-overlay[data-state="float"] .pulse-float-cards {
     pointer-events: auto;
   }
   .pulse-float-card {

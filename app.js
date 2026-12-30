@@ -227,6 +227,7 @@
       state = next;
       overlay.setAttribute('data-state', state);
       overlay.setAttribute('aria-hidden', String(state === 'idle'));
+      overlay.inert = state === 'idle';
       fab.setAttribute('data-state', state);
       fabBtn.setAttribute('aria-expanded', String(state !== 'idle'));
       document.body.classList.toggle('pulse-state-float', state === 'float');
@@ -234,9 +235,10 @@
       if (state === 'zoom') renderZoom(activeIdx);
     };
 
-    // Hover over pulsing launcher blooms the floating overlay
+    // Hover over pulsing launcher blooms the floating overlay (pointer devices only)
+    const canHover = window.matchMedia('(hover: hover) and (pointer: fine)');
     fabBtn.addEventListener('mouseenter', () => {
-      if (state === 'idle') setState('float');
+      if (canHover.matches && state === 'idle') setState('float');
     });
 
     // Click toggles idle -> float -> idle
