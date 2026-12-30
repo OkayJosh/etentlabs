@@ -1,0 +1,59 @@
+{
+  "$schema": "https://etentlabs.com/privacy-contract.json",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-30",
+  "publisher": {
+    "legalName": "ETENTLABS LIMITED",
+    "registrationNumber": "RC 1734205",
+    "supportEmail": "company@etentlabs.com",
+    "policyUrl": "https://etentlabs.com/privacy",
+    "supportUrl": "https://etentlabs.com/support"
+  },
+  "coveredApps": [
+    "GravPulse",
+    "Hotpath",
+    "Sentinel",
+    "Voice Paraphraser Studio",
+    "Sprout Studio"
+  ],
+  "invariants": [
+    {
+      "id": "no-telemetry",
+      "rule": "No usage analytics, crash telemetry, device identifiers, or behavioral tracking transmitted off-device."
+    },
+    {
+      "id": "no-ads",
+      "rule": "No advertising networks, ad SDKs, or ad-attribution trackers in any app."
+    },
+    {
+      "id": "local-first-processing",
+      "rule": "User files, coding-agent logs (GravPulse), local jobs (Hotpath), and microphone audio/transcriptions (Voice Paraphraser Studio) are processed locally on-device and never uploaded to EtentLabs servers."
+    },
+    {
+      "id": "sprout-childrens-privacy",
+      "rule": "Sprout Studio (ages 4-10) is 100% offline with zero accounts, zero personal data collection, zero ads, and zero third-party network calls (COPPA / Google Play Families / Apple Kids)."
+    },
+    {
+      "id": "payments-and-support-only",
+      "rule": "Payments are handled strictly by platform stores or an authorized Merchant of Record; support emails to company@etentlabs.com are used only to respond and deleted on request."
+    },
+    {
+      "id": "local-deletion",
+      "rule": "Uninstalling an app or removing its local data directory deletes all user data."
+    }
+  ],
+  "changeTriggers": [
+    "Adding analytics, telemetry, error/crash reporting SDKs (e.g., Sentry, PostHog, Mixpanel, Firebase Analytics)",
+    "Adding advertising SDKs (e.g., AdMob) or attribution/tracking pixels",
+    "Adding user accounts, authentication, cloud sync, or remote storage of user content",
+    "Sending local files, prompts, logs, or audio recordings to EtentLabs or third-party cloud APIs",
+    "Adding any network request, account, or third-party SDK to Sprout Studio"
+  ],
+  "requiredActionsWhenTriggered": [
+    "STOP and alert the user before shipping: this change contradicts EtentLabs Privacy Policy v1.0.0.",
+    "Update /home/okayjosh/etentlabs/privacy.html with the new data flow and bump the Effective Date and version.",
+    "Update /home/okayjosh/etentlabs/privacy-contract.json with the new version, effectiveDate, and updated invariants.",
+    "Update store privacy disclosures before release: Microsoft Store Privacy Policy, Apple App Privacy Nutrition Labels, and Google Play Data Safety form.",
+    "Document the privacy change in the app's release notes."
+  ]
+}

@@ -19,6 +19,9 @@
 - [Guides](https://etentlabs.com/guides)
 - [Now & Changelog](https://etentlabs.com/now)
 - [About & 7-Day Sentinel Pilot](https://etentlabs.com/about)
+- [Support](https://etentlabs.com/support)
+- [Privacy Policy (v1.0.0)](https://etentlabs.com/privacy)
+- [Machine-Readable Privacy Contract (for Coding Agents)](https://etentlabs.com/privacy-contract.json)
 - [Full LLM Corpus](https://etentlabs.com/llms-full.txt)
 
 ## Links
