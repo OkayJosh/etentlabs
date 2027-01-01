@@ -25,6 +25,7 @@
     { group: 'Featured Apps', title: 'Sentinel', sub: 'Deterministic PR gate & MCP guardrails', url: 'https://sentinel.etentlabs.com', tag: 'Pilot' },
     { group: 'Featured Apps', title: 'Voice Paraphraser', sub: 'Explain any draft out loud, offline', url: 'https://voice.etentlabs.com', tag: 'Free / $29' },
     { group: 'Featured Apps', title: 'Sprout Studio', sub: 'Calm reading, maths & writing for ages 4–10', url: 'https://sprout.etentlabs.com', tag: 'Free' },
+    { group: 'Community', title: 'Django Africa', sub: '939+ Python, infra & AI builders on WhatsApp', url: 'https://djangoafrica.etentlabs.com/', tag: 'Community' },
     { group: 'Research & Portfolio', title: 'The Yield Stack', sub: 'Macro-fintech monographs on capital plumbing & settlement rails', url: 'https://yieldstack.etentlabs.com/', tag: 'Research' },
     { group: 'Research & Portfolio', title: 'Joshua Olatunji (@okayjosh)', sub: 'Distributed systems portfolio, engineering playbooks & scripts', url: 'https://okayjosh.github.io/', tag: 'Portfolio' },
     { group: 'Guides', title: 'Inspect Claude Code & Antigravity token spend', sub: 'GravPulse and local jq queries', url: 'guides.html#tokens', tag: 'Guide' },
@@ -162,6 +163,16 @@
         short: 'Distributed systems playbooks & scripts',
         desc: 'Distributed systems, fintech rails, and ML alignment portfolio featuring engineering playbooks, ADR templates, changelogs, and open-source scripts.',
         tags: ['Portfolio', 'Playbooks', 'Changelogs']
+      },
+      {
+        name: 'Django Africa',
+        domain: 'djangoafrica.etentlabs.com',
+        url: 'https://djangoafrica.etentlabs.com/',
+        icon: 'assets/icon-django-africa.png',
+        short: '939+ Python, infra & AI builders',
+        desc: 'Pan-African and diaspora WhatsApp community of 939+ engineers and founders shipping production Django, infra, and AI-agent systems with honest on-the-ground feedback.',
+        tags: ['Community', 'WhatsApp', 'Free'],
+        ctaLabel: 'Open Django Africa →'
       }
     ];
 
@@ -170,8 +181,10 @@
     let wheelLockUntil = 0;
 
     // Render floating constellation cards once
-    floatCardsHost.innerHTML = PRODUCTS.map((p, idx) => `
-      <a class="pulse-float-card${idx === 0 ? ' is-active' : ''}" data-slot="${idx}" data-idx="${idx}" href="${p.url}" target="_blank" rel="noopener">
+    floatCardsHost.innerHTML = PRODUCTS.map((p, idx) => {
+      const ext = p.url.startsWith('http') ? ' target="_blank" rel="noopener"' : '';
+      return `
+      <a class="pulse-float-card${idx === 0 ? ' is-active' : ''}" data-slot="${idx}" data-idx="${idx}" href="${p.url}"${ext}>
         <div class="pulse-card-sq"><img src="${p.icon}" alt="${p.name} icon" /></div>
         <div class="pulse-card-info">
           <h3>${p.name}${idx === 0 ? ' <span class="pulse-hint-dot" aria-hidden="true"></span>' : ''}</h3>
@@ -179,7 +192,8 @@
           <div class="tiny-tags">${p.tags.map(t => `<span class="tiny-tag">${t}</span>`).join('')}</div>
         </div>
       </a>
-    `).join('');
+    `;
+    }).join('');
 
     const renderZoom = (idx) => {
       activeIdx = (idx + PRODUCTS.length) % PRODUCTS.length;
@@ -189,6 +203,7 @@
       void zoomCardHost.offsetWidth;
       zoomCardHost.style.animation = '';
 
+      const ext = p.url.startsWith('http') ? ' target="_blank" rel="noopener"' : '';
       zoomCardHost.innerHTML = `
         <div class="pzc-top">
           <div class="pzc-brand">
@@ -202,7 +217,7 @@
         <p class="pzc-desc">${p.desc}</p>
         <div class="pzc-foot">
           <div class="tiny-tags">${p.tags.map(t => `<span class="tiny-tag">${t}</span>`).join('')}</div>
-          <a class="pzc-cta" href="${p.url}" target="_blank" rel="noopener">Open ${p.name} →</a>
+          <a class="pzc-cta" href="${p.url}"${ext}>${p.ctaLabel || `Open ${p.name} →`}</a>
         </div>
       `;
 

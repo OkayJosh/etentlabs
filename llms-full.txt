@@ -4,7 +4,7 @@ Canonical URL: https://etentlabs.com/
 Concise Index: https://etentlabs.com/llms.txt
 Sitemap: https://etentlabs.com/sitemap.xml
 Creator: Joshua Olatunji (@OkayJoshDev / @okayjosh)
-Last Updated: 2026-12-30
+Last Updated: 2027-01-01
 
 > EtentLabs is the independent software studio of Joshua Olatunji, building small, focused, local-first desktop apps for AI coding, speaking, and early learning, alongside macro-fintech research (The Yield Stack) and distributed systems playbooks (okayjosh.github.io). Every app runs offline on your machine by default — no ads, no silent cloud uploads, no forced accounts, zero tracking.
 
@@ -75,7 +75,13 @@ Official profiles:
 
 ---
 
-## 3. Research & Portfolio Hubs
+## 3. Community, Research & Portfolio Hubs
+
+### Django Africa
+- URL: https://djangoafrica.etentlabs.com/
+- WhatsApp Invite: https://chat.whatsapp.com/D5O7Ef51xEDEhuns8hClaI
+- Category: Engineering Community (Free, 939+ Members)
+- Summary: Pan-African and diaspora builder community of 939+ Python, infrastructure, and AI engineers anchored in Django and run by Joshua Olatunji (EtentLabs). Focused on production architecture and debugging (Celery, Postgres, Redis, deploys, security), honest reviews of shipped products and real moats against frontier LLMs, AI-agent workflows (token spend, zero-token automation, reliability guardrails), and consistent shipping momentum.
 
 ### The Yield Stack
 - URL: https://yieldstack.etentlabs.com/

@@ -9,6 +9,9 @@
 - [Voice Paraphraser Studio](https://voice.etentlabs.com/): Offline desktop studio (Linux, macOS, Windows) with Cloze Recall word fade-out, local faster-whisper transcription, tough follow-up Q&A defense mode, and clean .docx export in your exact spoken voice. Free locally; $29 Founding Lifetime / $9 mo Pro.
 - [Sprout Studio](https://sprout.etentlabs.com/): Free forever, 100% offline Montessori-inspired desktop app (ages 4-10) grounded in Science of Reading (40 Dolch sight words), Singapore Math CPA progression, and Handwriting Without Tears. Zero ads, zero accounts.
 
+## Community
+- [Django Africa](https://djangoafrica.etentlabs.com/): WhatsApp community of 939+ African Python, infrastructure, and AI builders focused on production architecture (Django, Celery, Postgres, Redis), honest reviews of shipped products, AI-agent workflows & token economics, and consistent shipping momentum. Invite: https://chat.whatsapp.com/D5O7Ef51xEDEhuns8hClaI
+
 ## Research & Portfolio
 - [The Yield Stack](https://yieldstack.etentlabs.com/): Institutional-grade macro-fintech monographs dissecting capital plumbing, central bank liquidity mechanics, sovereign settlement rails, and programmable treasury infrastructure across Africa and emerging South-South corridors.
 - [Joshua Olatunji (@okayjosh)](https://okayjosh.github.io/): Distributed systems, fintech rails, and ML alignment portfolio featuring engineering playbooks, architecture templates, changelogs, and scripts.
@@ -27,5 +30,6 @@
 ## Links
 - GitHub: https://github.com/OkayJosh
 - X: https://x.com/OkayJoshDev
+- Community (Django Africa): https://djangoafrica.etentlabs.com/
 - Portfolio: https://okayjosh.github.io/
 - Sitemap: https://etentlabs.com/sitemap.xml
